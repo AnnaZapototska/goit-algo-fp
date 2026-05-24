@@ -1,3 +1,4 @@
+# Part 1: Implement a singly linked list with the following functionalities:
 class Node:
     def __init__(self, data):
         self.data = data
@@ -98,7 +99,7 @@ class LinkedList:
 
         return sorted_list
 
-
+# Part 2: Implement a function to merge two sorted linked lists into a single sorted linked list.
 def merge_two_sorted_lists(list1, list2):
 
     dummy = Node(0)
